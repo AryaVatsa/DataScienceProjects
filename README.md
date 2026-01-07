@@ -1,5 +1,5 @@
 Hi this is my repository where I try out data science and AI projects <br />
-Most projects follow a similar format where I try to test my own knowledge by implementing a mathematical model then apply to the real world context <br />
+Most projects follow a similar format where I try to test my own knowledge by implementing a mathematical model then apply to the real world context (usually in a financial context since stock data is easily available) <br />
 While I try to make my implementation as optimal as I can in these projects I mostly focus on the mathematical concepts rather than optimal programming (especially so for older projects when I was less familiar with python) <br />
 Project titles link to the respective source code files <br />
 
