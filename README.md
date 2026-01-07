@@ -1,8 +1,20 @@
 Hi this is my repository where I try out data science and AI projects 
-
+most projects follow a similar format where I try to test my own knowledge by implementing a mathematical model then apply to the real world context
+while i try to make my implementation as optimal as I can in these projects I mostly focus on the mathematical concepts rather than optimal programming (especially so for older projects when I was less familiar with python)
+Project titles link to the respective source code files 
 
 
 list of contents:
+
+  &emsp;[Cubic Interpolation Self Implementation and real world stock data application](https://github.com/AryaVatsa/DataScienceProjects/blob/main/Interpolations.ipynb)
+   
+  &emsp;&emsp;-My own implementation of cubic spline interpolation using numpy for Gaussian Elimination and Matplotlib for visualisation
+
+  &emsp;&emsp;-Starts off with a manual example to test mathematical understanding followed by automation to scale for larger datasets 
+  
+  &emsp;&emsp;-Interpolate Daily AAPL price data for a month for real world application using Yfinance and Pandas 
+
+
 
 
   &emsp;[MNIST Number Recognition/NN with Numpy.ipynb](https://github.com/AryaVatsa/DS-Tryouts-personal/blob/main/MNIST%20Number%20Recognition/NN%20with%20Numpy.ipynb)
@@ -16,8 +28,6 @@ list of contents:
   &emsp;&emsp;-will try using deep learning with keras to upscale to image recognition (likely classify cats and dogs and play with different optimisers)
 
   
-
-
 
     
   &emsp;[Human Keyboard Spam Recognition/Keyboard Spam Bayes.ipynb](https://github.com/AryaVatsa/DS-Tryouts-personal/blob/main/Human%20Keyboard%20Spam%20Recognition/Keyboard%20Spam%20Bayes.ipynb)
